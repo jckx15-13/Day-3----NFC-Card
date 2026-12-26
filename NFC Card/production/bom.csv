@@ -1,0 +1,7 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+C1,0603,1,DNP / C0G,
+"C2, C3",0603,2,100n / X7R,
+"D1, D2, D3, D4",0603,4,Low-Vf red LED,
+"R1, R2, R3, R4",0603,4,470R,
+"SW1, SW2, SW3, SW4",Latching_Contact_Pads_TBD,4,PUSH-PUSH / NO,
+U1,HVQFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,1,NHS3100/A1Z,
